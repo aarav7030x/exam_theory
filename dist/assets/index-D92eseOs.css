@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+}
+.txt-green {
+  color: #7cc576;
+}
+.btn1 {
+  color: #fff;
+  background: #7cc576;
+  border: none;
+  padding: 9px 22px;
+}
+.hero,
+.footer {
+  color: #fff;
+  background: #111 url(/img/hero-bg.png);
+}
+.hero {
+  padding: 75px 0;
+}
+.ic {
+  color: #b5453c;
+  font-size: 24px;
+}
+.t-img {
+  object-fit: cover;
+  width: 100%;
+  height: 260px;
+}
+.c-ic {
+  color: #7cc576;
+  background: #eaf6e9;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  display: flex;
+}
+.f-box {
+  background: #fff;
+  border-radius: 25px;
+  max-width: 360px;
+  margin: auto;
+  padding: 4px;
+  display: flex;
+}
+.f-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 5px 12px;
+}
+.s-ic {
+  color: #fff;
+  background: #7cc576;
+  border-radius: 50%;
+  margin: 0 4px;
+  padding: 6px 10px;
+  text-decoration: none;
+}
